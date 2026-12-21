@@ -2,7 +2,7 @@
 import sys,zipfile,pathlib,re
 P=pathlib.Path
 target=P(sys.argv[1])
-sources="""Cargo.lock Cargo.toml build.rs tauri.conf.json ui/app.tsx ui/app.css dist/index.html src/lib.rs src/main.rs src/studio.ico src/helper.py src/bin/voice-host.rs extension/button.js extension/bridge.js extension/voice.js extension/manifest.json native.json package.json package-lock.json setup.nsi smoke.py BUILD.md icon.ps1 package-share.py""".split()
+sources="""Cargo.lock Cargo.toml build.rs tauri.conf.json ui/app.tsx ui/app.css dist/index.html src/lib.rs src/main.rs src/studio.ico src/helper.py src/bin/voice-host.rs extension/button.js extension/bridge.js extension/voice.js extension/whatsapp.js extension/manifest.json native.json package.json package-lock.json setup.nsi smoke.py test-extension.cjs BUILD.md icon.ps1 package-share.py""".split()
 with zipfile.ZipFile(target,'x',compression=zipfile.ZIP_DEFLATED) as z:
     z.write('target/Voice-Lens-Setup.exe','Voice-Lens-Setup.exe',compress_type=zipfile.ZIP_STORED)
     z.writestr('Start-Here.txt',P('Start-Here.txt').read_text(encoding='utf8').encode('utf-8-sig'))

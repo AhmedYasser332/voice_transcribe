@@ -28,10 +28,14 @@ fn receive() -> R<V> {
 fn run() -> R<()> {
     let mut data = vec![];
     let mut chunks = 0;
-    loop {
+    let source = loop {
         let v = receive()?;
         if v["op"] == "end" {
-            break;
+            break if v["source"] == "WhatsApp Web" {
+                "WhatsApp Web"
+            } else {
+                "Telegram"
+            };
         }
         chunks += 1;
         if chunks > 1400 {
@@ -44,7 +48,7 @@ fn run() -> R<()> {
             return Err("أكبر من 64 MB".into());
         }
         data.extend(chunk);
-    }
+    };
     if let Some(v) = cached(&hash(&data)) {
         send(json!({"note":v}))?;
         if receive()?["op"] != "retry" {
@@ -60,7 +64,7 @@ fn run() -> R<()> {
     }
     let mut agy = false;
     loop {
-        match transcribe(&data, seconds, "Telegram", true, agy, &|| false) {
+        match transcribe(&data, seconds, source, true, agy, &|| false) {
             Ok(note) => return send(json!({"note":note})),
             Err(msg) => {
                 send(json!({"failed":msg}))?;

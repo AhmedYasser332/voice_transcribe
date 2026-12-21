@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Voice Lens · Studio",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAry7tuWSiINcoTDeODVF8TgeRXmLRzEqctQbiV0AEt7ayXWVBt59CdCdfXJCcwHK5hfaO5bc0B8G/wIjm+Zm7UAgeTxH3K0gSgsSZuIoMTadRDduy/XoQeB03w+LasdXj0qokgvJwn6GLx6TTGJfTXRURAohysvYFD6T/BPjD14x70aBVbA3Iu5s8HlrWDy8TAwklNVpsVTyCHT3mEOsG9gt6Pnx2XvUrEZ4cNE5iIgJLsOzPIMH4f4SiU4S3vp4ScDibGolpswNJAOy8KOXzxp1asdwCri/q8c+AbBv6VlGBA+C5aM0ily8K5SmVWZnOQ/lcRKwIzH7TsFgf+WfyyQIDAQAB",
   "permissions": [
     "nativeMessaging"
@@ -21,7 +21,17 @@
     },
     {
       "matches": [
-        "https://web.telegram.org/*"
+        "https://web.whatsapp.com/*"
+      ],
+      "js": [
+        "whatsapp.js"
+      ],
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://web.telegram.org/*",
+        "https://web.whatsapp.com/*"
       ],
       "js": [
         "button.js"

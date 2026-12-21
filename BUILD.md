@@ -13,3 +13,4 @@ makensis setup.nsi
 ```
 
 The installer is target/Voice-Lens-Setup.exe. The extension manifest contains a public identifier key for Native Messaging. Do not put Gemini credentials in the source or bundle. The app stores encrypted credentials separately from preferences under the current user's Local AppData. Run smoke.py without arguments for the long-recording confirmation test.
+For offline extension fixtures, install Playwright locally with `npm install --no-save --package-lock=false playwright` and run `node test-extension.cjs` with Chrome installed. The test intercepts page requests and mocks native messaging.

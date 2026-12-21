@@ -1,0 +1,33 @@
+{
+  "productName": "Voice Lens",
+  "identifier": "local.ahmed.voicelens",
+  "build": {
+    "frontendDist": "dist"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "Voice Lens",
+        "width": 540,
+        "height": 530,
+        "visible": false,
+        "focus": false,
+        "decorations": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "resizable": true,
+        "minWidth": 330,
+        "minHeight": 265
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; style-src 'self' 'unsafe-inline'"
+    }
+  },
+  "bundle": {
+    "icon": [
+      "src/studio.ico"
+    ]
+  }
+}

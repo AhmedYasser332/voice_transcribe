@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"build":"esbuild ui/app.tsx --bundle --minify --outfile=dist/app.js"},"dependencies":{"react":"^19","react-dom":"^19","esbuild":"^0.25"}}

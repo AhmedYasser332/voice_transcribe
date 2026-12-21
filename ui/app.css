@@ -1,0 +1,15 @@
+*{box-sizing:border-box}body{margin:0;background:#171715;color:#fff8ec;font:15px/1.65 'Segoe UI',sans-serif;color-scheme:dark}main{margin:5px;border:1px solid #746754;border-radius:12px;background:#252422;height:calc(100vh - 10px);display:flex;flex-direction:column;padding:14px 17px 7px}header,footer{display:flex;align-items:center;gap:5px}header{cursor:move;user-select:none}header b{letter-spacing:2px;color:#ffb567;font:700 16px Consolas}small{font:12px Consolas;letter-spacing:2px;color:#cbc3b6;margin-right:auto}header button{font-size:24px;border:0;padding:0 9px}section{flex:1;overflow:auto;scrollbar-width:thin;padding:10px 2px}aside{color:#ffb46f;font-size:13px;margin:8px 0}button,input,select,textarea{font:inherit;color:inherit;background:#292826;border:1px solid #5d574e;border-radius:6px;padding:6px 12px;margin:3px;cursor:pointer}button:hover{border-color:#ffac55;color:#ffbd79}.cta,.cta:hover{background:#ffac60;color:#221e19;font-weight:bold;border-color:#ffbb77}footer,article{border-top:1px solid #4e4840;padding-top:6px}footer button{font-size:13px;border:none;color:#d2c8bc}p{white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0 15px}.transcript{font-size:17px;max-height:151px;overflow:auto}textarea,input{width:96%;cursor:text}textarea{height:155px}article{padding-bottom:12px}h2{font-size:19px}
+body{overflow:hidden}section{min-height:0;padding:4px 0}
+main{padding:8px 14px 5px}header{height:28px;justify-content:space-between;direction:ltr}header b{font-size:13px;order:1}header button{font-size:19px;padding:0 7px}
+.result{display:flex;flex-direction:column;gap:5px}
+.result aside{font-size:12px;margin:0;color:#ffb46f}
+.result .transcript{flex:1;min-height:0;max-height:none;margin:3px 0;line-height:1.78;scrollbar-width:thin;scrollbar-color:#a27952 transparent;padding-inline-end:6px}
+.actions{display:flex;gap:6px}.actions button,footer button{font-size:13px;margin:0;padding:3px 10px}
+footer{gap:2px;padding-top:3px;margin-top:3px}footer button{font-size:12px;padding:1px 7px;background:none}footer button:last-child{margin-right:auto}
+button:focus-visible{outline:2px solid #ffb567}
+.edge{position:fixed;z-index:10}.North,.South{left:0;right:0;height:7px;cursor:ns-resize}.East,.West{top:0;bottom:0;width:7px;cursor:ew-resize}
+[class*="North"]{top:0}[class*="South"]{bottom:0}[class*="West"]{left:0}[class*="East"]{right:0}
+.NorthEast,.SouthWest,.NorthWest,.SouthEast{width:13px;height:13px;z-index:11;cursor:nwse-resize}.NorthEast,.SouthWest{cursor:nesw-resize}
+
+
+.key{display:flex;align-items:center;gap:6px;margin:8px 0}.key input{flex:1;min-width:0;cursor:text}.key button{font-size:13px}code{color:#ffbd79;user-select:all}
